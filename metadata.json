@@ -1,0 +1,6 @@
+{
+  "name": "دليل الطيبات - د. ضياء عوضي",
+  "description": "تطبيق جوال للتفريق بين الأطعمة المسموحة (الطيبات) والممنوعة (الخبيثات) في نظام الدكتور ضياء عوضي مع نصائح صحية وفاحص أطعمة ذكي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
